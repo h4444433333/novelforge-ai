@@ -1,0 +1,24 @@
+# Core backend runtime
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+pydantic>=2.7,<3.0
+pydantic-settings>=2.2,<3.0
+python-dotenv>=1.0,<2.0
+dashscope>=1.23,<2.0
+loguru>=0.7,<1.0
+tenacity>=8.2,<10.0
+requests>=2.31,<3.0
+PyYAML>=6.0.1,<7.0
+
+# Research / text processing
+duckduckgo-search>=6.1,<8.0
+beautifulsoup4>=4.12.2,<5.0
+lxml>=4.9.3,<6.0
+
+# Contributor test tooling
+pytest>=8.2,<9.0
+
+# Optional enhancements (install manually when needed)
+# pip install txtai sentence-transformers
+# txtai>=6.2.0
+# sentence-transformers>=2.2.2

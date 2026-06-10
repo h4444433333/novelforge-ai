@@ -1,0 +1,5 @@
+- [ ] Backend: Add `GET /novels/{id}/graph` to `src/api.py` <!-- id: 0 -->
+- [ ] Frontend: Install `react-force-graph-2d` <!-- id: 1 -->
+- [ ] Frontend: Create `components/features/KnowledgeGraphViewer.tsx` <!-- id: 2 -->
+- [ ] Frontend: Add Graph to `app/novels/[id]/page.tsx` <!-- id: 3 -->
+- [ ] Frontend: Add Retry button to `app/chapters/[id]/page.tsx` <!-- id: 4 -->

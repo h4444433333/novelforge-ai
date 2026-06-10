@@ -1,0 +1,3 @@
+- [x] PlannerAgent generates a scene-by-scene beat sheet.
+- [x] WriterAgent generates actual story content with dialogue and action.
+- [x] Generated content does not contain meta-headers like "Introduction" or "Conclusion".

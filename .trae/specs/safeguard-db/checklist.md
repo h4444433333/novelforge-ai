@@ -1,0 +1,4 @@
+- [ ] Update `src/config.py` with `WRITING_ENV` and `RUNTIME_DIR` <!-- id: 0 -->
+- [ ] Update `src/scheduler.py` to use `settings.RUNTIME_DIR` <!-- id: 1 -->
+- [ ] Update `src/storage.py` to implement backup on save <!-- id: 2 -->
+- [ ] Clean up `runtime/chapters.json` <!-- id: 3 -->

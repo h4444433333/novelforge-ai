@@ -1,0 +1,6 @@
+- [x] Next.js project initialized and running.
+- [x] Dashboard displays list of novels fetched from API.
+- [x] Can create a new novel via the UI.
+- [x] Novel Detail page shows chapters and their statuses correctly.
+- [x] Chapter Viewer displays content for completed chapters.
+- [x] Scheduler Start/Stop buttons work and reflect status.

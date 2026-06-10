@@ -1,0 +1,5 @@
+- [ ] Planner receives novel title, genre, and previous chapter summary.
+- [ ] Writer receives novel title, genre, and previous chapter summary.
+- [ ] Critic outputs feedback in Chinese.
+- [ ] Generated content reflects the "Cyberpunk Cultivation" theme.
+- [ ] Chapters are more coherent due to context sharing.

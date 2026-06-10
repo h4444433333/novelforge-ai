@@ -1,0 +1,5 @@
+- [x] App name is "智笔小说工厂" in header and page title.
+- [x] Dashboard text is in Chinese.
+- [x] Create Novel form labels and placeholders are in Chinese.
+- [x] Novel Detail and Chapter Detail pages are in Chinese.
+- [x] Novel creation works successfully without error popup.

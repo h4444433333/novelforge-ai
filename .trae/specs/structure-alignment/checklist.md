@@ -1,0 +1,6 @@
+- [ ] `projects/` directory exists.
+- [ ] New novels create the full folder hierarchy (`00_config`, `01_knowledge_base`, etc.).
+- [ ] `ContextManager` reads/writes from `02_runtime_state`.
+- [ ] `KnowledgeBase` reads/writes from `01_knowledge_base`.
+- [ ] `KnowledgeGraph` reads/writes from `01_knowledge_base/graph_store`.
+- [ ] `SchedulerEngine` logs to `logs/`.

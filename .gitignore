@@ -1,0 +1,59 @@
+# OS / editor
+.DS_Store
+.history/
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+frontend/.env.local
+frontend/.env.*.local
+
+# Runtime / generated state
+runtime/
+runtime_test/
+projects/
+logs/
+*.log
+image/
+
+# Private / non-redistributable data
+data/reference_novels/
+data/style_dnas/
+data/style_index/
+data/checkpoints/
+data/events/
+data/chapters.json
+data/chapters.json.bak
+data/novels.json
+data/scheduler_state.json
+
+# Local models and training artifacts
+local_models/
+src/train/data/
+src/train/adapters/
+*.safetensors
+*.gguf
+
+# Local agent / MCP state
+.trae/*
+!.trae/specs/
+!.trae/specs/**

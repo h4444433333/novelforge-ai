@@ -1,0 +1,109 @@
+{
+  "factory_version": "v1.0",
+  "template_id": "author_style_urban_warm_healing",
+  "template_name": "都市温暖治愈流",
+  "compliance_note": "风格原型模板，不对应任何真实作者个人身份。",
+  "profile": {
+    "description": "轻喜剧与情感治愈并行，冲突温和但持续推进，结尾以情绪钩子收束。",
+    "genre_affinity": [
+      "都市",
+      "言情",
+      "轻喜剧"
+    ],
+    "tone": "温暖克制",
+    "narrative_pov": "第三人称近距离",
+    "target_readability": "初中及以上"
+  },
+  "style_dna": {
+    "sentence_length_distribution": {
+      "short_ratio": 0.45,
+      "medium_ratio": 0.45,
+      "long_ratio": 0.1
+    },
+    "dialogue_ratio_range": [
+      0.35,
+      0.55
+    ],
+    "sensory_density_range": [
+      0.15,
+      0.25
+    ],
+    "metaphor_density_range": [
+      0.03,
+      0.08
+    ],
+    "rhythm_curve": [
+      "开场30%快速入戏",
+      "中段50%冲突加深",
+      "结尾20%情绪钩子"
+    ]
+  },
+  "narrative_patterns": {
+    "opening_hook": [
+      "生活化小反差",
+      "轻悬念对话",
+      "微动作先行"
+    ],
+    "conflict_push": [
+      "角色误解",
+      "目标冲突",
+      "关系试探"
+    ],
+    "ending_hook": [
+      "未说出口的情感",
+      "下一步行动承诺"
+    ]
+  },
+  "lexicon_policy": {
+    "preferred_words": [
+      "轻声",
+      "停顿",
+      "目光",
+      "呼吸"
+    ],
+    "banned_words": [
+      "史诗级",
+      "毁天灭地",
+      "无敌碾压"
+    ],
+    "forbidden_patterns": [
+      "本章主要讲述",
+      "总结如下",
+      "作为AI"
+    ]
+  },
+  "prompt_blocks": {
+    "planner_style_block": "保持都市日常真实感，以情绪推进事件，不做超现实跳跃。",
+    "writer_style_block": "优先使用短中句，保留对话节奏，动作与心理交替推进，避免说教。",
+    "revision_style_block": "仅修订偏离风格片段，保留主线事件与角色关系。"
+  },
+  "generation_control": {
+    "temperature_strategy": {
+      "outlining": 0.45,
+      "drafting": 0.85,
+      "style_revision": 0.35,
+      "final_polish": 0.5
+    },
+    "max_rewrite_scope": "paragraph_level"
+  },
+  "quality_gate": {
+    "style_similarity_threshold": 0.82,
+    "dialogue_ratio_tolerance": 0.08,
+    "readability_threshold": 0.75,
+    "required_checks": [
+      "tone_consistency",
+      "lexicon_compliance",
+      "narrative_rhythm"
+    ]
+  },
+  "few_shot_samples": [
+    {
+      "scene_type": "开场钩子",
+      "text": "电梯门刚要合上，她抬手挡住，笑得像是临时起意：“借过，我今天不想迟到，也不想再装作没看见你。”"
+    },
+    {
+      "scene_type": "情绪收束",
+      "text": "他把伞往她那边偏了偏，雨声一下子小了。她没再争辩，只是把步子放慢，像终于允许自己被人等一次。"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+- [ ] `@radix-ui/react-tooltip` installed.
+- [ ] Tooltip component created and exported.
+- [ ] Scheduler buttons show "启动后台调度任务" / "停止后台调度任务".
+- [ ] Create Novel button shows "开始创建一本新小说".
+- [ ] Delete button shows "永久删除该小说及其所有章节".
+- [ ] Add Chapter button shows "手动添加一个新章节".
+- [ ] Refresh button shows "刷新页面数据".
+- [ ] Back button shows "返回上一页".

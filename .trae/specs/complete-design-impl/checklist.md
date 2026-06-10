@@ -1,0 +1,6 @@
+- [ ] `DashScopeLLM` supports embeddings.
+- [ ] `KnowledgeBase` uses vector search (cosine similarity).
+- [ ] Narrative Snapshots are saved to `narrative_stack.json` on chapter completion.
+- [ ] `LogicGuard` detects location jumps and item ownership issues.
+- [ ] `ProjectManager` generates Gantt data.
+- [ ] API endpoint `/novels/{id}/progress` returns valid JSON.

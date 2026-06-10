@@ -1,0 +1,5 @@
+- [ ] `DELETE /novels/{id}` endpoint works.
+- [ ] Novel is removed from `novels.json` and memory.
+- [ ] Frontend dashboard shows a delete button (trash icon).
+- [ ] Clicking delete prompts for confirmation.
+- [ ] Confirming delete removes the novel from the UI immediately.

@@ -1,0 +1,4 @@
+- [ ] Backend supports pausing/resuming individual novels.
+- [ ] Scheduler skips tasks for paused novels.
+- [ ] Novel Detail page has a specific Play/Pause button.
+- [ ] Novel status updates correctly ("ongoing" <-> "paused").

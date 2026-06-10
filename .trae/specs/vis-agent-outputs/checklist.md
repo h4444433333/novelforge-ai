@@ -1,0 +1,5 @@
+- [ ] Frontend: Install `@radix-ui/react-tabs` <!-- id: 0 -->
+- [ ] Frontend: Create `components/ui/tabs.tsx` <!-- id: 1 -->
+- [ ] Backend: Add `GET /novels/{id}/artifacts` <!-- id: 2 -->
+- [ ] Frontend: Create `components/features/ArtifactsViewer.tsx` <!-- id: 3 -->
+- [ ] Frontend: Add Artifacts tab to `app/novels/[id]/page.tsx` <!-- id: 4 -->

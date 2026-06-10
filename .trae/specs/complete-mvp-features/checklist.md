@@ -1,0 +1,4 @@
+- [ ] Update `src/models.py` with missing `ChapterState` and `Task` fields <!-- id: 0 -->
+- [ ] Update `src/scheduler.py` with `retry_chapter`, `rollback_chapter`, and `recover` methods <!-- id: 1 -->
+- [ ] Update `src/api.py` with new endpoints <!-- id: 2 -->
+- [ ] Verify implementation <!-- id: 3 -->

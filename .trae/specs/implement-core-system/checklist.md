@@ -1,0 +1,7 @@
+- [ ] `src/core/` directory created.
+- [ ] `ContextManager` tracks narrative stack and todos per novel.
+- [ ] `KnowledgeBase` stores and retrieves character/world info.
+- [ ] `KnowledgeGraph` tracks entity relationships.
+- [ ] `LogicGuard` validates content against rules.
+- [ ] Scheduler uses all above components during `process_task`.
+- [ ] Novel data is isolated in `data/novels/{novel_id}/`.

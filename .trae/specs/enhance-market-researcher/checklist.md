@@ -1,0 +1,4 @@
+- [ ] `duckduckgo-search`, `requests`, `beautifulsoup4` are installed.
+- [ ] `MarketResearcherAgent` uses `DDGS` to fetch real search results.
+- [ ] Generated Market Report contains specific, recent information from the web.
+- [ ] Fallback to simulation works if network is down.

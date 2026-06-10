@@ -1,0 +1,3 @@
+- [ ] Creating a new novel automatically creates "第 1 章".
+- [ ] The new chapter status is PENDING (or OUTLINING if scheduler picks it up fast).
+- [ ] User is redirected to novel detail page and sees Chapter 1 immediately.

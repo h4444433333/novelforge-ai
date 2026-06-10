@@ -1,0 +1,4 @@
+- [ ] Web UI shows distinct badges for "Logic Verifying", "Compliance Reviewing", "Reviewing".
+- [ ] `MarketResearcherAgent` exists and generates trend reports.
+- [ ] New novels have a "Market Report" stored in their context.
+- [ ] `PlannerAgent` prompt includes "Market Trends" to guide plot direction.

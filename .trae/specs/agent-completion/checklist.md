@@ -1,0 +1,4 @@
+- [ ] `ShowrunnerAgent` exists and populates `characters.json` / `world_setting.json`.
+- [ ] `FactCheckerAgent` exists and queries Wikipedia.
+- [ ] `SchedulerEngine` runs Showrunner on novel creation.
+- [ ] `SchedulerEngine` runs Fact Checker during verification phase.
